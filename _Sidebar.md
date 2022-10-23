@@ -1,0 +1,17 @@
+[Home](https://github.com/rsv-code/aussom.base/wiki)
+
+**Aussom Basics**
+* [The Hello World](https://github.com/rsv-code/aussom.base/wiki/The-Hello-World)
+* [OOP and Aussom](https://github.com/rsv-code/aussom.base/wiki/OOP-and-Aussom)
+* [Variables](https://github.com/rsv-code/aussom.base/wiki/Variables)
+* [Data Types](https://github.com/rsv-code/aussom.base/wiki/Data-Types)
+* [Functions](https://github.com/rsv-code/aussom.base/wiki/Functions)
+* [Conditional Statements](https://github.com/rsv-code/aussom.base/wiki/Conditional-Statements)
+* [Loops](https://github.com/rsv-code/aussom.base/wiki/Loops)
+* [Exception Handling](https://github.com/rsv-code/aussom.base/wiki/Exception-Handling)
+* [Operators](https://github.com/rsv-code/aussom.base/wiki/Operators)
+* [Inheritance](https://github.com/rsv-code/aussom.base/wiki/Inheritance)
+* [Static Classes](https://github.com/rsv-code/aussom.base/wiki/Static-Classes)
+* [Extern Classes and Functions](https://github.com/rsv-code/aussom.base/wiki/Extern-Classes-and-Functions)
+* [Modules](https://github.com/rsv-code/aussom.base/wiki/Modules)
+* [Intro to the Standard Library](https://github.com/rsv-code/aussom.base/wiki/Intro-to-the-Standard-Library)
